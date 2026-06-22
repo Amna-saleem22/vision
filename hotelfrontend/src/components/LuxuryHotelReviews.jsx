@@ -4,7 +4,8 @@ import StarIcon from '@mui/icons-material/Star';
 import StarBorderIcon from '@mui/icons-material/StarBorder';
 import VerifiedIcon from '@mui/icons-material/Verified';
 import FormatQuoteIcon from '@mui/icons-material/FormatQuote';
-
+import theme from '../theme/theme';
+import { COLORS, TYPOGRAPHY, SPACING, BUTTON ,LIGHT_COLORS} from '../theme/designSystem';
 // ===== Theme constants (from Luxury_Stay_Navbar_Footer_Theme.pdf) =====
 const THEME = {
   // Core Brand Colors — luxury gold
@@ -266,8 +267,9 @@ const LuxuryHotelReviews = () => {
         /* ===== UNIQUE CLASS NAMES FOR REVIEWS SECTION ===== */
         .luxury-review-section {
           background-color: ${THEME.bgMain};
+          height: 100%;
           padding: 6rem 2rem;
-          font-family: 'Inter', 'Helvetica Neue', sans-serif;
+        
           color: ${THEME.textPrimary};
           position: relative;
           overflow: hidden;
@@ -281,6 +283,7 @@ const LuxuryHotelReviews = () => {
         /* Section Header */
         .luxury-review-header {
           text-align: center;
+          height: 100px;
           margin-bottom: 4rem;
         }
 
@@ -601,7 +604,7 @@ const LuxuryHotelReviews = () => {
             transition={{ duration: 0.8 }}
             className="luxury-review-header"
           >
-            <h2 className="luxury-review-title">
+            <h2 className="luxuy-review-titler">
               Guest <span>Testimonials</span>
             </h2>
             <p className="luxury-review-subtitle">

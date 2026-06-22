@@ -27,17 +27,71 @@ const LIGHT = {
 const EASE = 'background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease, box-shadow 0.35s ease';
 
 const sharedTypography = {
-  fontFamily: SANS,
-  h1: { fontFamily: SERIF, fontSize: TYPOGRAPHY.h1.xs, fontWeight: 700, lineHeight: 1.15, letterSpacing: '-0.01em' },
-  h2: { fontFamily: SERIF, fontSize: TYPOGRAPHY.h2.xs, fontWeight: 700, lineHeight: 1.2,  letterSpacing: '-0.01em' },
-  h3: { fontFamily: SERIF, fontSize: TYPOGRAPHY.h3.xs, fontWeight: 600, lineHeight: 1.28 },
-  h4: { fontFamily: SERIF, fontSize: TYPOGRAPHY.h4.xs, fontWeight: 600 },
-  h5: { fontFamily: SANS,  fontSize: '1.25rem',        fontWeight: 600 },
-  h6: { fontFamily: SANS,  fontSize: '1.125rem',       fontWeight: 600 },
-  body1:    { fontFamily: SANS, fontSize: TYPOGRAPHY.body.xs,   lineHeight: 1.7  },
-  body2:    { fontFamily: SANS, fontSize: TYPOGRAPHY.bodySmall, lineHeight: 1.65 },
-  caption:  { fontFamily: SANS, fontSize: TYPOGRAPHY.caption },
-  overline: { fontFamily: SANS, letterSpacing: '0.12em', fontWeight: 500 },
+  fontFamily: '"Playfair Display", Georgia, serif',
+
+  h1: {
+    fontFamily: '"Playfair Display", Georgia, serif',
+    fontSize: TYPOGRAPHY.h1.xs,
+    fontWeight: 700,
+    lineHeight: 1.15,
+    letterSpacing: '-0.01em',
+  },
+
+  h2: {
+    fontFamily: '"Playfair Display", Georgia, serif',
+    fontSize: TYPOGRAPHY.h2.xs,
+    fontWeight: 700,
+    lineHeight: 1.2,
+    letterSpacing: '-0.01em',
+  },
+
+  h3: {
+    fontFamily: '"Playfair Display", Georgia, serif',
+    fontSize: TYPOGRAPHY.h3.xs,
+    fontWeight: 600,
+    lineHeight: 1.28,
+  },
+
+  h4: {
+    fontFamily: '"Playfair Display", Georgia, serif',
+    fontSize: TYPOGRAPHY.h4.xs,
+    fontWeight: 600,
+  },
+
+  h5: {
+    fontFamily: '"Playfair Display", Georgia, serif',
+    fontSize: '1.25rem',
+    fontWeight: 600,
+  },
+
+  h6: {
+    fontFamily: '"Playfair Display", Georgia, serif',
+    fontSize: '1.125rem',
+    fontWeight: 600,
+  },
+
+  body1: {
+    fontFamily: '"Playfair Display", Georgia, serif',
+    fontSize: TYPOGRAPHY.body.xs,
+    lineHeight: 1.7,
+  },
+
+  body2: {
+    fontFamily: '"Playfair Display", Georgia, serif',
+    fontSize: TYPOGRAPHY.bodySmall,
+    lineHeight: 1.65,
+  },
+
+  caption: {
+    fontFamily: '"Playfair Display", Georgia, serif',
+    fontSize: TYPOGRAPHY.caption,
+  },
+
+  overline: {
+    fontFamily: '"Playfair Display", Georgia, serif',
+    letterSpacing: '0.12em',
+    fontWeight: 500,
+  },
 };
 
 export function createAppTheme(mode = 'dark') {

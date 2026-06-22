@@ -30,7 +30,7 @@ export const TYPOGRAPHY = {
   h2: { xs: '1.75rem', md: '2.25rem', lg: '2.5rem' },
   h3: { xs: '1.5rem', md: '1.75rem', lg: '2rem' },
   h4: { xs: '1.25rem', md: '1.5rem' },
-  body: { xs: '0.9375rem', md: '1rem' },
+  body: { xs: '30px', md: '1rem' },
   bodySmall: '0.875rem',
   caption: '0.75rem',
   overline: { xs: '0.75rem', md: '0.875rem' },

@@ -27,33 +27,11 @@ import RoomServiceIcon from '@mui/icons-material/RoomService';
 import AirportShuttleIcon from '@mui/icons-material/AirportShuttle';
 import BusinessIcon from '@mui/icons-material/Business';
 import axios from 'axios';
-
+import theme from '../theme/theme';
+import { COLORS, TYPOGRAPHY, SPACING, BUTTON ,LIGHT_COLORS} from '../theme/designSystem';
 // ===== Theme constants =====
-const COLORS = {
-  background: '#0A0909',
-  backgroundElevated: '#141210',
-  surface: '#141210',
-  text: '#F0EBE1',
-  textSecondary: 'rgba(240, 235, 225, 0.68)',
-  textMuted: 'rgba(240, 235, 225, 0.45)',
-  primaryLight: '#C9A96E',
-  primaryDark: '#A68550',
-  border: 'rgba(201, 169, 110, 0.12)',
-  borderStrong: 'rgba(201, 169, 110, 0.36)',
-};
 
-const SPACING = {
-  sectionY: 6,
-  sectionYCompact: 4,
-  sectionX: 2,
-  gridGap: 3,
-  contentGap: 4,
-};
 
-const CONTAINER = {
-  content: 'lg',
-  wide: 'lg',
-};
 
 // Create axios instance with base URL from environment or default
 const axiosInstance = axios.create({
@@ -324,12 +302,12 @@ const Contact = () => {
           background-color: #0a0a0a;
           min-height: 100vh;
           position: relative;
-          font-family: 'Inter', 'Helvetica Neue', sans-serif;
+          
         }
 
         /* ===== Hero Section ===== */
         .luxury-contact-hero {
-          height: 60vh;
+          height: 100vh;
           position: relative;
           display: flex;
           align-items: center;
@@ -342,15 +320,25 @@ const Contact = () => {
             height: 70vh;
           }
         }
+.luxury-contact-hero-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 100%;
 
-        .luxury-contact-hero-bg {
-          position: absolute;
-          top: 0;
-          left: 0;
-          right: 0;
-          bottom: 0;
-          background: linear-gradient(135deg, #0a0a0a 0%, #0d1b2a 50%, #C9A96E 100%);
-        }
+  background:
+    linear-gradient(
+      rgba(0,0,0,0.65),
+      rgba(0,0,0,0.45)
+    ),
+    url("/https://media.istockphoto.com/id/1780197519/photo/man-paying-something-with-a-credit-card-at-the-hotel-reception.webp?a=1&b=1&s=612x612&w=0&k=20&c=Nzp20yJuLAUTZr6MPWb33dTKHAAa6KWNbG0QQufXOj4=");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
 
         .luxury-contact-hero-bg::before {
           content: '';
@@ -877,19 +865,7 @@ const Contact = () => {
               </Typography>
 
               {/* Scroll indicator */}
-              <motion.div
-                animate={{
-                  y: [0, 15, 0],
-                }}
-                transition={{
-                  duration: 2,
-                  repeat: Infinity,
-                  ease: "easeInOut"
-                }}
-                className="luxury-contact-scroll"
-              >
-                <Box className="luxury-contact-scroll-box" />
-              </motion.div>
+            
             </motion.div>
           </div>
         </Box>

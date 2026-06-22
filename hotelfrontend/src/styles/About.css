@@ -1,0 +1,389 @@
+/* ===== Hero Section ===== */
+        .luxury-hero-section {
+          height: 80vh;
+          position: relative;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          overflow: hidden;
+        }
+
+        @media (min-width: 900px) {
+          .luxury-hero-section {
+            height: 90vh;
+          }
+        }
+
+        .luxury-hero-background {
+          position: absolute;
+          top: 0;
+          left: 0;
+          right: 0;
+          bottom: 0;
+          background-image: url('https://images.unsplash.com/photo-1566073771259-6a8506099945?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80');
+          background-size: cover;
+          background-position: center;
+        }
+
+        .luxury-hero-background::before {
+          content: '';
+          position: absolute;
+          top: 0;
+          left: 0;
+          right: 0;
+          bottom: 0;
+          background: linear-gradient(135deg, rgba(10,10,10,0.9) 0%, rgba(10,10,10,0.7) 100%);
+          z-index: 1;
+        }
+
+        .luxury-hero-background::after {
+          content: '';
+          position: absolute;
+          top: 0;
+          left: 0;
+          right: 0;
+          bottom: 0;
+          background: radial-gradient(circle at 70% 50%, rgba(201,169,110,0.2) 0%, transparent 60%);
+          z-index: 2;
+        }
+
+        .luxury-hero-content {
+          position: relative;
+          z-index: 10;
+          max-width: 1280px;
+          margin: 0 auto;
+          padding: 0 2rem;
+          width: 100%;
+        }
+
+        .luxury-hero-text {
+          position: relative;
+          z-index: 20;
+          text-align: center;
+        }
+
+        .luxury-hero-overline {
+          letter-spacing: 4px;
+          margin-bottom: 1rem;
+          display: block;
+        }
+
+        .luxury-hero-title {
+          line-height: 1.2;
+          margin-bottom: 1.5rem;
+        }
+
+        .luxury-hero-title span {
+          display: block;
+        }
+
+        .luxury-hero-description {
+          max-width: 800px;
+          /* margin: 0 auto 2rem auto;
+          line-height: 1.75; */
+        }
+
+        .luxury-hero-buttons {
+          display: flex;
+          justify-content: center;
+          gap: 1rem;
+        }
+
+        @media (max-width: 600px) {
+          .luxury-hero-buttons {
+            flex-direction: column;
+            align-items: center;
+          }
+        }
+
+        /* ===== Scroll Indicator ===== */
+        .luxury-scroll-indicator {
+          position: absolute;
+          bottom: 40px;
+          left: 50%;
+          transform: translateX(-50%);
+          z-index: 20;
+        }
+
+        .luxury-scroll-box {
+          width: 30px;
+          height: 50px;
+          border-radius: 15px;
+          position: relative;
+          backdrop-filter: blur(5px);
+        }
+
+        .luxury-scroll-box::before {
+          content: '';
+          position: absolute;
+          top: 8px;
+          left: 50%;
+          transform: translateX(-50%);
+          width: 4px;
+          height: 8px;
+          border-radius: 2px;
+          animation: scrollBounce 2s infinite;
+        }
+
+        @keyframes scrollBounce {
+          0%, 100% { transform: translateX(-50%) translateY(0); opacity: 1; }
+          50% { transform: translateX(-50%) translateY(15px); opacity: 0.5; }
+        }
+
+        /* ===== Achievements Bar ===== */
+        .luxury-achievements-wrapper {
+          max-width: 1280px;
+          margin: -3rem auto 0 auto;
+          padding: 0 2rem;
+          position: relative;
+          z-index: 30;
+        }
+
+        .luxury-achievements-paper {
+          padding: 2rem;
+          backdrop-filter: blur(10px);
+          border-radius: 8px;
+        }
+
+        .luxury-achievements-grid {
+          display: grid;
+          grid-template-columns: repeat(4, 1fr);
+          gap: 1.5rem;
+          align-items: center;
+        }
+
+        @media (max-width: 640px) {
+          .luxury-achievements-grid {
+            grid-template-columns: repeat(2, 1fr);
+          }
+        }
+
+        .luxury-achievement-item {
+          text-align: center;
+        }
+
+        .luxury-achievement-icon {
+          margin-bottom: 0.5rem;
+        }
+
+        .luxury-achievement-number {
+          font-weight: 700;
+        }
+
+        .luxury-achievement-label {
+        }
+
+        /* ===== Section Styles ===== */
+        .luxury-section {
+          padding: 6rem 2rem;
+        }
+
+        .luxury-section-alt {
+          padding: 6rem 2rem;
+          position: relative;
+        }
+
+        .luxury-section-alt::before {
+          top: 0;
+        }
+
+        .luxury-section-alt::after {
+          bottom: 0;
+        }
+
+        .luxury-container {
+          max-width: 1280px;
+          margin: 0 auto;
+        }
+
+        /* ===== History Section ===== */
+        .luxury-history-grid {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 4rem;
+          align-items: center;
+        }
+
+        @media (max-width: 900px) {
+          .luxury-history-grid {
+            grid-template-columns: 1fr;
+            gap: 3rem;
+          }
+        }
+
+        .luxury-history-title {
+          margin-bottom: 2rem;
+          line-height: 1.3;
+        }
+
+        .luxury-history-title span {
+          margin-left: 0.5rem;
+        }
+
+        .luxury-history-feature {
+          display: flex;
+          align-items: center;
+          margin-bottom: 2rem;
+          gap: 1rem;
+        }
+
+        .luxury-history-icon {
+        }
+
+        .luxury-history-subtitle {
+        }
+
+        .luxury-history-text {
+          margin-bottom: 2rem;
+          line-height: 1.75;
+        }
+
+        .luxury-history-chips {
+          display: flex;
+          gap: 1rem;
+          flex-wrap: wrap;
+        }
+
+        .luxury-history-image-wrapper {
+          position: relative;
+        }
+
+        .luxury-history-border {
+          position: absolute;
+          top: -16px;
+          left: -16px;
+          right: 16px;
+          bottom: 16px;
+          border-radius: 8px;
+          z-index: 1;
+        }
+
+        .luxury-history-image {
+          width: 100%;
+          height: auto;
+          border-radius: 8px;
+          position: relative;
+          z-index: 2;
+          box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+        }
+
+        .luxury-timeline {
+          display: flex;
+          justify-content: space-between;
+          margin-top: 2rem;
+          padding: 0 1rem;
+        }
+
+        .luxury-timeline-item {
+          text-align: center;
+        }
+
+        .luxury-timeline-dot {
+          width: 12px;
+          height: 12px;
+          border-radius: 50%;
+          margin-bottom: 0.5rem;
+          margin-left: auto;
+          margin-right: auto;
+        }
+
+        .luxury-timeline-year {
+        }
+
+
+        .luxury-mission-grid {
+          display: grid;
+          grid-template-columns: 1fr 1fr;
+          gap: 2rem;
+        }
+
+        @media (max-width: 900px) {
+          .luxury-mission-grid {
+            grid-template-columns: 1fr;
+          }
+        }
+
+        /* ===== Staff Grid ===== */
+        .luxury-staff-grid {
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+          gap: 2rem;
+        }
+
+        @media (max-width: 900px) {
+          .luxury-staff-grid {
+            grid-template-columns: repeat(2, 1fr);
+          }
+        }
+
+        @media (max-width: 600px) {
+          .luxury-staff-grid {
+            grid-template-columns: 1fr;
+          }
+        }
+
+        /* ===== Environment Grid ===== */
+        .luxury-environment-grid {
+          display: grid;
+          grid-template-columns: repeat(3, 1fr);
+          gap: 2rem;
+        }
+
+        @media (max-width: 900px) {
+          .luxury-environment-grid {
+            grid-template-columns: repeat(2, 1fr);
+          }
+        }
+
+        @media (max-width: 600px) {
+          .luxury-environment-grid {
+            grid-template-columns: 1fr;
+          }
+        }
+
+        /* ===== Core Values Grid ===== */
+        .luxury-values-grid {
+          display: grid;
+          grid-template-columns: repeat(4, 1fr);
+          gap: 2rem;
+        }
+
+        @media (max-width: 900px) {
+          .luxury-values-grid {
+            grid-template-columns: repeat(2, 1fr);
+          }
+        }
+
+        @media (max-width: 600px) {
+          .luxury-values-grid {
+            grid-template-columns: 1fr;
+          }
+        }
+
+        /* ===== Text Utilities ===== */
+        .luxury-text-center {
+          text-align: center;
+        }
+
+        .luxury-mb-1 {
+          margin-bottom: 0.5rem;
+        }
+
+        .luxury-mb-2 {
+          margin-bottom: 1rem;
+        }
+
+        .luxury-mb-3 {
+          margin-bottom: 1.5rem;
+        }
+
+        .luxury-mb-4 {
+          margin-bottom: 2rem;
+        }
+
+        .luxury-mx-auto {
+          margin-left: auto;
+          margin-right: auto;
+        }
+
+      

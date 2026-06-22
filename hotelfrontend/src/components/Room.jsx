@@ -34,37 +34,12 @@ import BalconyIcon from '@mui/icons-material/Balcony';
 import HotTubIcon from '@mui/icons-material/HotTub';
 import LightIcon from '@mui/icons-material/Light';
 import { useThemeMode } from '../context/ThemeContext';
-
 // ===== Theme constants =====
-const COLORS = {
-  background: '#0A0909',
-  backgroundElevated: '#141210',
-  surface: '#141210',
-  text: '#F0EBE1',
-  textSecondary: 'rgba(240, 235, 225, 0.68)',
-  textMuted: 'rgba(240, 235, 225, 0.45)',
-  primaryLight: '#C9A96E',
-  primaryDark: '#A68550',
-  border: 'rgba(201, 169, 110, 0.12)',
-  borderStrong: 'rgba(201, 169, 110, 0.36)',
-};
-
-const SPACING = {
-  sectionY: 6,
-  sectionX: 2,
-  gridGap: 3,
-  contentGap: 3,
-  inlineGap: 2,
-  titleToBody: 2,
-  sectionTitleBottom: 4,
-  cardPadding: 3,
-};
-
-const CONTAINER = {
-  content: 'lg',
-  wide: 'lg',
-  form: 'sm',
-};
+import { COLORS, TYPOGRAPHY, SPACING, BUTTON ,LIGHT_COLORS} from '../theme/designSystem';
+import theme from '../theme/theme';
+import { Link } from 'react-router-dom';
+import ScrollIndicator from "../components/common/ScrollIndicator";
+// ===== Theme constants =====
 
 const RoomsPage = () => {
   const { isDark } = useThemeMode();
@@ -157,7 +132,7 @@ const RoomsPage = () => {
   const diningCategories = [
     {
       id: 1,
-      name: 'Continental Breakfast',
+      name: 'Gourmet Breakfast',
       description: 'Start your day with our exquisite breakfast buffet featuring fresh pastries, premium coffee, and international delicacies.',
       icon: <BreakfastDiningIcon sx={{ fontSize: 48 }} />,
       image: 'https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80',
@@ -165,7 +140,7 @@ const RoomsPage = () => {
     },
     {
       id: 2,
-      name: 'Premium Lunch Buffet',
+      name: 'Curated Lunch',
       description: 'Indulge in our lavish lunch spread featuring live cooking stations, seafood delicacies, and global cuisines.',
       icon: <LunchDiningIcon sx={{ fontSize: 48 }} />,
       image: 'https://images.unsplash.com/photo-1551218808-94e220e084d2?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80',
@@ -173,7 +148,7 @@ const RoomsPage = () => {
     },
     {
       id: 3,
-      name: 'Candle Light Dinner',
+      name: 'Fine Dining',
       description: 'Experience romantic fine dining with panoramic views, gourmet cuisine, and an extensive wine collection.',
       icon: <DinnerDiningIcon sx={{ fontSize: 48 }} />,
       image: 'https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80',
@@ -241,7 +216,7 @@ const RoomsPage = () => {
 
         /* ===== Hero Section ===== */
         .luxury-rooms-hero {
-          height: 70vh;
+          height: 100vh;
           position: relative;
           display: flex;
           align-items: center;
@@ -257,12 +232,25 @@ const RoomsPage = () => {
 
         .luxury-rooms-hero-bg {
           position: absolute;
-          top: 0;
-          left: 0;
-          right: 0;
-          bottom: 0;
-          background: linear-gradient(135deg, #0a0a0a 0%, #111827 50%, #0d1b2a 100%);
-        }
+          inset: 0;
+         
+        
+  background:
+    linear-gradient(
+      rgba(10,10,10,0.65),
+      rgba(10,10,10,0.45)
+    ),
+    url("/hotelabout.avif");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat; 
+  
+  
+  
+  
+  }
+
 
         .luxury-rooms-hero-bg::before {
           content: '';
@@ -318,41 +306,6 @@ const RoomsPage = () => {
           text-shadow: 0 2px 10px rgba(0,0,0,0.5);
         }
 
-        /* ===== Scroll Indicator ===== */
-        .luxury-rooms-scroll {
-          position: absolute;
-          bottom: 40px;
-          left: 50%;
-          transform: translateX(-50%);
-        }
-
-        .luxury-rooms-scroll-box {
-          width: 30px;
-          height: 50px;
-          border: 2px solid rgba(201,169,110,0.5);
-          border-radius: 15px;
-          position: relative;
-          background-color: rgba(0,0,0,0.3);
-          backdrop-filter: blur(5px);
-        }
-
-        .luxury-rooms-scroll-box::before {
-          content: '';
-          position: absolute;
-          top: 8px;
-          left: 50%;
-          transform: translateX(-50%);
-          width: 4px;
-          height: 8px;
-          background-color: #C9A96E;
-          border-radius: 2px;
-          animation: scrollBounce 2s infinite;
-        }
-
-        @keyframes scrollBounce {
-          0%, 100% { transform: translateX(-50%) translateY(0); opacity: 1; }
-          50% { transform: translateX(-50%) translateY(15px); opacity: 0.5; }
-        }
 
         /* ===== Section Styles ===== */
         .luxury-rooms-section {
@@ -844,19 +797,7 @@ const RoomsPage = () => {
               </Typography>
 
               {/* Scroll indicator */}
-              <motion.div
-                animate={{
-                  y: [0, 15, 0],
-                }}
-                transition={{
-                  duration: 2,
-                  repeat: Infinity,
-                  ease: "easeInOut"
-                }}
-                className="luxury-rooms-scroll"
-              >
-                <Box className="luxury-rooms-scroll-box" />
-              </motion.div>
+           <ScrollIndicator />
             </motion.div>
           </div>
         </Box>
@@ -1146,7 +1087,7 @@ const RoomsPage = () => {
                 <motion.div
                   whileHover={{ scale: 1.05 }}
                   whileTap={{ scale: 0.95 }}
-                >
+                ><Link to="/login">
                   <Button
                     variant="contained"
                     size="large"
@@ -1169,7 +1110,7 @@ const RoomsPage = () => {
                     }}
                   >
                     Reserve Now
-                  </Button>
+                  </Button></Link>
                 </motion.div>
 
                 <Typography className="luxury-cta-caption">

@@ -52,13 +52,13 @@ const Navbar = () => {
   };
 
   const publicItems = [
-    { text: 'Home', path: '/', icon: <HomeIcon /> },
-    { text: 'About', path: '/about', icon: <InfoIcon /> },
-    { text: 'Rooms', path: '/rooms', icon: <HotelIcon /> },
-    { text: 'Reviews', path: '/reviews', icon: <RateReviewIcon /> },
-    { text: 'Contact', path: '/contact', icon: <ContactMailIcon /> },
-    { text: 'Login', path: '/login', icon: <LoginIcon /> },
-  ];
+  { text: 'Welcome', path: '/', icon: <HomeIcon /> },
+  { text: 'The Residence', path: '/about', icon: <InfoIcon /> },
+  { text: 'Accommodations', path: '/rooms', icon: <HotelIcon /> },
+  { text: 'Guest Reviews', path: '/reviews', icon: <RateReviewIcon /> },
+  { text: 'Concierge', path: '/contact', icon: <ContactMailIcon /> },
+  { text: 'Sign In', path: '/login', icon: <LoginIcon /> },
+];
   const staffItems = [
     { text: 'Staff Panel', path: '/staff', icon: <BadgeIcon /> },
     { text: 'Logout', action: handleLogout, icon: <LoginIcon /> },

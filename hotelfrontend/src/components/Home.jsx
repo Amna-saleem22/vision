@@ -493,7 +493,7 @@ const galleryImages = [
         .premium-hotel-about {
           background-color: #0A0909;
           padding: 6rem 2rem;
-          font-family: 'Inter', 'Helvetica Neue', sans-serif;
+        
           color: #F0EBE1;
           position: relative;
           overflow: hidden;
@@ -570,7 +570,7 @@ const galleryImages = [
 
         .premium-hotel-heading {
           font-size: clamp(2rem, 4vw, 3rem);
-          font-family: 'Playfair Display', Georgia, serif;
+        
           font-weight: 400;
           letter-spacing: 0.5px;
           margin: 0 0 0.5rem 0;
@@ -788,7 +788,7 @@ const galleryImages = [
     .lx-gallery {
       padding: 90px 24px;
       background-color: #0A0909;
-      font-family: 'Inter', sans-serif;
+      
       overflow: hidden;
       position: relative;
       transition: background-color 0.38s ease;
@@ -809,7 +809,7 @@ const galleryImages = [
     }
     .lx-gallery-title {
       text-align: center;
-      font-family: 'Playfair Display', Georgia, serif;
+    
       font-size: clamp(2rem, 5vw, 3rem);
       font-weight: 300; letter-spacing: 2px; text-transform: uppercase;
       color: #F0EBE1; margin: 0 0 10px;

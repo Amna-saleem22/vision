@@ -5,7 +5,7 @@ import CssBaseline from "@mui/material/CssBaseline";
 import theme from "./theme/theme.js";
 
 // ================= PAGES =================
-//import Home from "./pages/Home.jsx";
+
 import BookingForm from "./pages/BookingForm.jsx";
 import SummaryPage from "./pages/SummaryPage.jsx";
 import CheckoutPage from "./pages/CheckoutPage.jsx";

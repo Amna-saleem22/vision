@@ -29,50 +29,8 @@ import BusinessIcon from '@mui/icons-material/Business';
 import WorkspacePremiumIcon from '@mui/icons-material/WorkspacePremium';
 
 // ===== Theme constants =====
-const COLORS = {
-  background: '#0A0909',
-  backgroundElevated: '#141210',
-  surface: '#141210',
-  text: '#F0EBE1',
-  textSecondary: 'rgba(240, 235, 225, 0.68)',
-  textMuted: 'rgba(240, 235, 225, 0.45)',
-  primaryLight: '#C9A96E',
-  primaryDark: '#A68550',
-  border: 'rgba(201, 169, 110, 0.12)',
-  borderStrong: 'rgba(201, 169, 110, 0.36)',
-};
-
-const SPACING = {
-  sectionY: 6,
-  sectionX: 2,
-  gridGap: 4,
-  contentGap: 3,
-  inlineGap: 2,
-  titleToBody: 2,
-  sectionTitleBottom: 4,
-  cardPadding: 3,
-};
-
-const TYPOGRAPHY = {
-  hero: { xs: '2.5rem', md: '4rem', lg: '5rem' },
-  h1: { xs: '2rem', md: '3rem' },
-  h2: { xs: '1.75rem', md: '2.5rem' },
-  h3: { xs: '1.5rem', md: '2rem' },
-  h4: { xs: '1.25rem', md: '1.5rem' },
-  body: { xs: '1rem', md: '1.125rem' },
-  bodySmall: { xs: '0.875rem', md: '1rem' },
-  caption: '0.75rem',
-  overline: '0.75rem',
-};
-
-const BUTTON = {
-  large: { py: 1.5, px: 4 },
-  borderRadius: 2,
-};
-
-const CONTAINER = {
-  content: 'lg',
-};
+import { COLORS, TYPOGRAPHY, SPACING, BUTTON } from '../theme/designSystem';
+import theme from '../theme/theme';
 
 const About = () => {
   // Refs for scroll animations
@@ -104,7 +62,7 @@ const About = () => {
         name: "Ali Khan",
       role: 'General Manager',
       experience: '15+ years',
-      image: 'https://images.unsplash.com/photo-1560250097-0b93528c311a?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
+      image: '/general.webp',
       bio: 'Leading our team with passion and dedication to excellence',
       expertise: ['Luxury Service', 'Operations'],
     },
@@ -113,7 +71,7 @@ const About = () => {
     name: "Sara Ahmed",
       role: 'Head of Guest Relations',
       experience: '12+ years',
-      image: 'https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
+      image: 'Head of Guest Relations.avif',
       bio: 'Ensuring every guest feels like royalty',
       expertise: ['VIP Treatment', 'Concierge'],
     },
@@ -122,7 +80,7 @@ const About = () => {
      name: "Ahmed Raza",
       role: 'Executive Chef',
       experience: '20+ years',
-      image: 'https://images.unsplash.com/photo-1583394293214-28ded15ee548?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
+      image: 'chef.webp',
       bio: 'Creating culinary masterpieces',
       expertise: ['French Cuisine', 'Wine Pairing'],
     },
@@ -131,7 +89,7 @@ const About = () => {
       name: 'Ayesha Malik',
       role: 'Spa Director',
       experience: '10+ years',
-      image: 'https://images.unsplash.com/photo-1580489944761-15a19d654956?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
+      image: '/spaa.webp',
       bio: 'Bringing holistic wellness to our guests',
       expertise: ['Wellness', 'Therapies'],
     },
@@ -140,7 +98,7 @@ const About = () => {
        name: "Usman Tariq",
       role: 'Head Concierge',
       experience: '18+ years',
-      image: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
+      image: '/headconcierge.webp',
       bio: 'Making the impossible possible',
       expertise: ['VIP Services', 'Travel Planning'],
     },
@@ -149,7 +107,7 @@ const About = () => {
       name: 'Zainab  Asad',
       role: 'Events Director',
       experience: '14+ years',
-      image: 'https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80',
+      image: '/event.webp',
       bio: 'Creating unforgettable memories',
       expertise: ['Weddings', 'Corporate Events'],
     },
@@ -167,18 +125,18 @@ const About = () => {
 
   // Achievements
   const achievements = [
-    { icon: <EmojiEventsIcon />, number: '50+', label: 'Awards' },
-    { icon: <GroupIcon />, number: '100k+', label: 'Happy Guests' },
-    { icon: <HotelIcon />, number: '15', label: 'Luxury Suites' },
-    { icon: <VerifiedIcon />, number: '35+', label: 'Years' },
+    { icon: <EmojiEventsIcon  sx={{ fontSize: 64 }}/>, number: '50+', label: 'Awards' },
+    { icon: <GroupIcon  sx={{ fontSize: 64 }}/>, number: '100k+', label: 'Happy Guests' },
+    { icon: <HotelIcon  sx={{ fontSize: 64 }}/>, number: '15', label: 'Luxury Suites' },
+    { icon: <VerifiedIcon  sx={{ fontSize: 64 }}/>, number: '35+', label: 'Years' },
   ];
 
   // Core values
   const coreValues = [
-    { value: 'Excellence', description: 'Perfection in everything', icon: <WorkspacePremiumIcon /> },
-    { value: 'Integrity', description: 'Honest and ethical', icon: <VerifiedIcon /> },
-    { value: 'Innovation', description: 'Constantly evolving', icon: <TrackChangesIcon /> },
-    { value: 'Care', description: 'Genuine concern', icon: <BusinessIcon /> },
+    { value: 'Excellence', description: 'Perfection in everything', icon: <WorkspacePremiumIcon   sx={{ fontSize: 64 }}/> },
+    { value: 'Integrity', description: 'Honest and ethical', icon: <VerifiedIcon  sx={{ fontSize: 64 }}/> },
+    { value: 'Innovation', description: 'Constantly evolving', icon: <TrackChangesIcon  sx={{ fontSize: 64 }}/> },
+    { value: 'Care', description: 'Genuine concern', icon: <BusinessIcon  sx={{ fontSize: 64 }}/> },
   ];
 
   // Animation variants
@@ -564,7 +522,7 @@ const About = () => {
 
         .luxury-timeline-year {
           color: ${COLORS.textSecondary};
-          font-size: 0.75rem;
+          font-size: 25px;
         }
 
         /* ===== Mission & Vision Grid ===== */
@@ -829,7 +787,7 @@ const About = () => {
                       animate={{ scale: 1 }}
                       transition={{ delay: index * 0.2, type: "spring", stiffness: 200 }}
                     >
-                      <Box className="luxury-achievement-icon">
+                      <Box className="luxury-achievement-icon" >
                         {item.icon}
                       </Box>
                       <Typography className="luxury-achievement-number">
@@ -994,6 +952,7 @@ const About = () => {
                           sx={{ 
                             backgroundColor: 'rgba(201,169,110,0.2)', 
                             color: COLORS.primaryLight,
+                             fontSize: TYPOGRAPHY.body,
                             border: `1px solid ${COLORS.border}`,
                           }}
                         />
@@ -1050,7 +1009,7 @@ const About = () => {
                           sx={{ 
                             backgroundColor: 'rgba(201,169,110,0.2)', 
                             color: COLORS.primaryLight,
-                            border: `1px solid ${COLORS.border}`,
+                            border: `1px solid ${COLORS.border}`, fontSize: TYPOGRAPHY.body,
                           }}
                         />
                       ))}
