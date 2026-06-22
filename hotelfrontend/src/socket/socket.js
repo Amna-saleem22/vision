@@ -2,7 +2,7 @@ import { io } from "socket.io-client";
 
 let socket = null;
 
-
+const BACKEND_URL = process.env.REACT_APP_BACKEND_URL || "http://localhost:5001";
 
 export const getSocket = () => {
   if (!socket) {
@@ -42,16 +42,9 @@ export const leaveAdminRoom = () => {
   }
 };
 
-
-
-
-
-
-
-
 export const initializeSocket = (token) => {
   if (!socket) {
-    socket = io(process.env.REACT_APP_API_URL || "http://localhost:5000", {
+    socket = io(BACKEND_URL, {
       auth: {
         token: token
       },
@@ -72,7 +65,6 @@ export const initializeSocket = (token) => {
     socket.on('disconnect', (reason) => {
       console.log('❌ Socket disconnected:', reason);
       if (reason === 'io server disconnect') {
-        // Reconnect if server disconnected
         socket.connect();
       }
     });

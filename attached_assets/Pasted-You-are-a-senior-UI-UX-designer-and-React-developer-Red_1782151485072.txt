@@ -1,0 +1,177 @@
+You are a senior UI/UX designer and React developer. 
+Redesign and refactor my entire luxury hotel website into a premium 5-star hotel experience like PC Hotel / Marriott / Hilton.
+
+GOALS:
+Create a fully reusable, scalable, consistent luxury design system with proper architecture, animations, and performance optimization.
+
+---
+
+1. GLOBAL DESIGN SYSTEM (MANDATORY)
+
+- Use ONE global font family across all pages:
+  "Playfair Display" for headings
+  "Inter" for body text
+
+- Create a central theme file:
+  /theme/designSystem.js
+
+Include:
+- colors (gold #C9A96E, dark #0A0A0A, ivory #F7F4EF)
+- spacing system (xs, sm, md, lg, xl)
+- border radius system
+- shadows system
+- typography system
+- animation presets
+
+NO inline random styling allowed.
+
+---
+
+2. UI CONSISTENCY RULE
+
+- All pages must use reusable components only:
+  Button, Card, SectionTitle, Container, ImageCard
+- No duplicate CSS across files
+- Everything must follow theme system
+
+---
+
+3. SCROLL ISSUE FIX (IMPORTANT BUG FIX)
+
+Fix routing issue:
+When user navigates Home → About → Home again,
+page must always start at top.
+
+IMPLEMENT:
+- scrollTo(0,0) on route change
+OR React Router ScrollToTop component
+
+---
+
+4. GALLERY SYSTEM (CATEGORY BASED)
+
+Fix gallery completely:
+
+Categories:
+- Spa
+- Rooms
+- Dining
+- Pool
+- Events
+
+RULE:
+When user clicks a category, ONLY relevant images must show.
+
+Example:
+Spa → spa luxury images
+Rooms → hotel rooms images
+Dining → restaurant fine dining images
+
+NO MIXED IMAGES ALLOWED.
+
+---
+
+5. IMAGE SYSTEM (CRITICAL FIX)
+
+- Fix broken image spacing issue
+- Use responsive grid system
+- Use lazy loading
+- Use fallback placeholder image
+- Ensure equal image aspect ratio
+
+Gallery must:
+- look like luxury masonry grid
+- no empty gaps
+- no broken layout on laptop
+
+---
+
+6. ROOMS MODULE (NEW FEATURE)
+
+Create:
+
+Room List Page:
+- Deluxe Room
+- Executive Suite
+- Presidential Suite
+
+Each room card includes:
+- image
+- price
+- short description
+- “View Details” button
+
+Room Detail Page (NEW ROUTE):
+/rooms/:id
+
+Must include:
+- full gallery images
+- amenities list
+- pricing
+- booking button
+- luxury description text
+- smooth animations
+
+---
+
+7. PREMIUM CONTENT WRITING STYLE
+
+Rewrite all text into luxury hotel tone:
+
+Avoid basic words like:
+- good
+- nice
+- big
+
+Use premium vocabulary:
+- "Exquisite"
+- "Refined elegance"
+- "Curated experience"
+- "Signature comfort"
+- "Unparalleled luxury"
+- "Gastronomic excellence"
+
+---
+
+8. ANIMATIONS (IMPORTANT)
+
+- smooth fade-in on scroll
+- stagger animations for cards
+- hover lift effect on cards
+- parallax hero sections
+- no heavy or laggy animations
+
+Use framer-motion properly.
+
+---
+
+9. PERFORMANCE FIX
+
+- optimize images
+- use lazy loading
+- remove unnecessary re-renders
+- memoize components where needed
+
+---
+
+10. RESPONSIVE DESIGN
+
+Must be perfect on:
+- mobile
+- tablet
+- laptop
+- large screens
+
+No layout breaking allowed.
+
+---
+
+FINAL OUTPUT:
+Provide:
+- improved folder structure
+- reusable components
+- fixed routing system
+- optimized gallery system
+- room detail page implementation
+- improved theme system
+- cleaned CSS architecture
