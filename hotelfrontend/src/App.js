@@ -5,7 +5,6 @@ import CssBaseline from "@mui/material/CssBaseline";
 import theme from "./theme/theme.js";
 
 // ================= PAGES =================
-
 import BookingForm from "./pages/BookingForm.jsx";
 import SummaryPage from "./pages/SummaryPage.jsx";
 import CheckoutPage from "./pages/CheckoutPage.jsx";
@@ -16,13 +15,14 @@ import RegisterPage from "./pages/RegisterPage.jsx";
 import DashboardPage from "./pages/DashboardPage.jsx";
 import UpdateBookingPage from "./pages/UpdateBookingPage.jsx";
 import FeedbackPage from "./pages/FeedbackPage.jsx";
+import RoomDetail from "./pages/RoomDetail.jsx";
 
 // ================= COMPONENTS (LAYOUT) =================
 import Navbar from "./components/Navbar.jsx";
 import Footer from "./components/Footer.jsx";
 import ChatWidget from "./components/ChatWidget.jsx";
 import Home from "./components/Home.jsx";
-// (Home page is already composed of sections inside pages/Home.jsx)
+import ScrollToTop from "./components/common/ScrollToTop.jsx";
 
 // ================= OTHER COMPONENT PAGES =================
 import About from "./components/About.jsx";
@@ -69,6 +69,8 @@ export default function App() {
       <CssBaseline />
 
       <BrowserRouter>
+        <ScrollToTop />
+
         {/* GLOBAL LAYOUT */}
         <Navbar />
         <ChatWidget />
@@ -79,6 +81,7 @@ export default function App() {
           <Route path="/" element={<Home />} />
           <Route path="/about" element={<About />} />
           <Route path="/rooms" element={<Room />} />
+          <Route path="/rooms/:id" element={<RoomDetail />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/reviews" element={<LuxuryHotelReviews />} />
 

@@ -903,10 +903,13 @@ const RoomsPage = () => {
                       </div>
 
                       <motion.div
-                        whileHover={{ scale: 1.05 }}
-                        whileTap={{ scale: 0.95 }}
+                        whileHover={{ scale: 1.03 }}
+                        whileTap={{ scale: 0.97 }}
+                        style={{ display: 'flex', gap: 8, flexDirection: 'column' }}
                       >
                         <Button
+                          component={Link}
+                          to={`/rooms/${room.id}`}
                           fullWidth
                           variant="contained"
                           endIcon={<ArrowForwardIcon />}
@@ -925,7 +928,24 @@ const RoomsPage = () => {
                             },
                           }}
                         >
-                         All Details
+                          View Details
+                        </Button>
+                        <Button
+                          component={Link}
+                          to="/login"
+                          fullWidth
+                          variant="outlined"
+                          sx={{
+                            color: '#C9A96E',
+                            borderColor: 'rgba(201,169,110,0.35)',
+                            fontWeight: 500,
+                            py: 1.25,
+                            borderRadius: 2,
+                            fontSize: '0.85rem',
+                            '&:hover': { borderColor: '#C9A96E', bgcolor: 'rgba(201,169,110,0.07)' },
+                          }}
+                        >
+                          Reserve Now
                         </Button>
                       </motion.div>
                     </CardContent>

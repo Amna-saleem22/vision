@@ -199,15 +199,20 @@ const Home = () => {
 
 
 const galleryImages = [
-  { id: 1, src: "https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?w=900&auto=format", alt: "Grand lobby with soaring chandelier", category: "Lobby", tall: true },
-  { id: 2, src: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=900&auto=format", alt: "Elegant suite with panoramic city view", category: "Room" },
-  { id: 3, src: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&auto=format", alt: "Infinity pool at sunset", category: "Pool" },
-  { id: 4, src: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&auto=format", alt: "Fine dining with ocean view", category: "Restaurant", wide: true },
-  { id: 5, src: "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=900&auto=format", alt: "Hotel exterior at dusk", category: "Exterior" },
-  { id: 6, src: "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=900&auto=format", alt: "Serene spa with marble and candlelight", category: "Spa" },
-  { id: 7, src: "https://images.unsplash.com/photo-1561501878-aabd62634533?w=900&auto=format", alt: "Grand ballroom with crystal chandeliers", category: "Events", tall: true },
-  { id: 8, src: "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?w=900&auto=format", alt: "Sky bar with panoramic rooftop views", category: "Bar" },
-  { id: 9, src: "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=900&auto=format", alt: "Luxury hotel pool terrace", category: "Pool" },
+  { id: 1,  src: "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=900&auto=format",  alt: "Serene spa sanctuary with marble finishes",     category: "Spa",    tall: true },
+  { id: 2,  src: "https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=900&auto=format",  alt: "Signature aromatherapy treatment suite",        category: "Spa" },
+  { id: 3,  src: "https://images.unsplash.com/photo-1515377905703-c4788e51af15?w=900&auto=format",  alt: "Thermal hydrotherapy experience",               category: "Spa" },
+  { id: 4,  src: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=900&auto=format",  alt: "Elegantly appointed Deluxe Room",               category: "Rooms" },
+  { id: 5,  src: "https://images.unsplash.com/photo-1566665797739-1674de7a421a?w=900&auto=format",  alt: "Executive Suite with panoramic city views",     category: "Rooms", tall: true },
+  { id: 6,  src: "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?w=900&auto=format",  alt: "Presidential Suite — the pinnacle of luxury",  category: "Rooms" },
+  { id: 7,  src: "https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=900&auto=format",  alt: "Michelin-starred fine dining experience",        category: "Dining", wide: true },
+  { id: 8,  src: "https://images.unsplash.com/photo-1551218808-94e220e084d2?w=900&auto=format",     alt: "Curated chef's table tasting menu",             category: "Dining" },
+  { id: 9,  src: "https://images.unsplash.com/photo-1533089860892-a7c6f0a88666?w=900&auto=format",  alt: "Gastronomic breakfast with artisan pastries",   category: "Dining" },
+  { id: 10, src: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=900&auto=format",  alt: "Infinity pool with breathtaking sunset views",  category: "Pool",   tall: true },
+  { id: 11, src: "https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=900&auto=format",  alt: "Rooftop pool terrace with cabana service",      category: "Pool" },
+  { id: 12, src: "https://images.unsplash.com/photo-1561501878-aabd62634533?w=900&auto=format",     alt: "Grand ballroom with crystal chandeliers",       category: "Events", tall: true },
+  { id: 13, src: "https://images.unsplash.com/photo-1505373877841-8d25f7d46678?w=900&auto=format",  alt: "Intimate private dining for corporate events",  category: "Events" },
+  { id: 14, src: "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?w=900&auto=format",  alt: "Elegant wedding reception in the grand hall",   category: "Events", wide: true },
 ];
 
   const sectionRef = useRef(null);
@@ -968,7 +973,7 @@ const galleryImages = [
     </div>
 
     <div className="lx-gallery-filters">
-      {['All', 'Lobby', 'Room', 'Pool', 'Restaurant', 'Exterior', 'Spa', 'Events', 'Bar'].map(cat => (
+      {['All', 'Spa', 'Rooms', 'Dining', 'Pool', 'Events'].map(cat => (
         <button
           key={cat}
           className={`lx-gf-btn${activeGalleryFilter === cat ? ' active' : ''}`}
