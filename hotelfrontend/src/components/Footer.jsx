@@ -79,7 +79,8 @@ const Footer = () => {
           position: relative;
           overflow: hidden;
           border-top: 1px solid ${COLORS.borderStrong};
-          font-family: 'Inter', 'Helvetica Neue', sans-serif;
+           fontFamily: '"Playfair Display", Georgia, serif',
+
         }
 
         .luxury-footer-container {
@@ -536,7 +537,7 @@ const Footer = () => {
           </div>
 
           {/* Decorative bottom line */}
-          <div className="luxury-footer-divider-line"></div>
+        
         </div>
       </footer>
     </>

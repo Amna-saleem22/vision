@@ -1,8 +1,8 @@
 import { createTheme } from '@mui/material/styles';
 import { SPACING, CONTAINER, TYPOGRAPHY, BUTTON } from './designSystem.js';
 
-const SERIF = '"Playfair Display", Georgia, "Times New Roman", serif';
-const SANS  = '"Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif';
+const SERIF = '"Playfair Display", Georgia, serif';
+const SANS  = '"Playfair Display", Georgia, serif';
 
 const GOLD       = '#C9A96E';
 const GOLD_LIGHT = '#DFC085';

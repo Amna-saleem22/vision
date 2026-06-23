@@ -1,7 +1,6 @@
-import axios from "axios";
-
+// import axios from "axios";
 const axiosInstance = axios.create({
-  baseURL: "/api",
+  baseURL: "http://localhost:5000/api",
   headers: {
     "Content-Type": "application/json",
   },
@@ -11,14 +10,14 @@ const axiosInstance = axios.create({
 axiosInstance.interceptors.request.use(
   (config) => {
     const token = localStorage.getItem("token");
+
     if (token) {
       config.headers.Authorization = `Bearer ${token}`;
     }
+
     return config;
   },
-  (error) => {
-    return Promise.reject(error);
-  }
+  (error) => Promise.reject(error)
 );
 
 axiosInstance.interceptors.response.use(
@@ -33,6 +32,7 @@ axiosInstance.interceptors.response.use(
     } else {
       console.log("NETWORK ERROR:", error.message);
     }
+
     return Promise.reject(error);
   }
 );
